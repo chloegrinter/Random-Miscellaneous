@@ -1,0 +1,5 @@
+total = 0
+for x in range(1,6):
+    total = total + x
+    print(total)
+print(total)
